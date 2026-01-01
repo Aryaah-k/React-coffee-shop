@@ -1,0 +1,11 @@
+.about {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.about img {
+  max-width: 400px;
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 20px;
+}
